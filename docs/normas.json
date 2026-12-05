@@ -1,6 +1,6 @@
 {
- "atualizado": "04/12/2026 14:33",
- "coleta": "1 normas novas, 0 dias sem edição baixada",
+ "atualizado": "05/12/2026 14:37",
+ "coleta": "2 normas novas, 0 dias sem edição baixada",
  "datas": [
   "2026-07-06",
   "2026-07-07",
@@ -119,7 +119,8 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
  "normas": [
   {
@@ -135,6 +136,34 @@
    "ementa": "RESOLUÇÃO-RE Nº 4.728, DE 2 DE DEZEMBRO DE 2026 O GERENTE-GERAL SUBSTITUTO DE PRODUTOS BIOLÓGICOS, RADIOFÁRMACOS, SANGUE, TECIDOS, CÉLULAS, ÓRGÃOS E PRODUTOS DE TERAPIA AVANÇADA DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe foram conferidas pelo art. 109, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 1",
    "gatilhos": "pesquisa clinica; área GGBIO",
    "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=90"
+  },
+  {
+   "id": "24716216",
+   "tipo": "Portaria",
+   "numero": "1.003",
+   "titulo": "PORTARIA SE/MS Nº 1.003, DE 3 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério da Saúde / Secretaria Executiva",
+   "data": "04/12/2026",
+   "secao": "DO1E",
+   "edicao": "228-A",
+   "pagina": "5",
+   "ementa": "Dá publicidade ao resultado preliminar das análises dos projetos no âmbito do Programa Nacional de Apoio à Atenção Oncológica (PRONON).",
+   "gatilhos": "pesquisas clinicas",
+   "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=600&pagina=5"
+  },
+  {
+   "id": "24716217",
+   "tipo": "Portaria",
+   "numero": "1.004",
+   "titulo": "PORTARIA SE/MS Nº 1.004, DE 3 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério da Saúde / Secretaria Executiva",
+   "data": "04/12/2026",
+   "secao": "DO1E",
+   "edicao": "228-A",
+   "pagina": "8",
+   "ementa": "Dá publicidade ao resultado preliminar das análises dos projetos no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD).",
+   "gatilhos": "pesquisas clinicas",
+   "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=600&pagina=8"
   },
   {
    "id": "24686886",
