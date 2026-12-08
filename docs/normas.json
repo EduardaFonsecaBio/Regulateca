@@ -1,5 +1,5 @@
 {
- "atualizado": "07/12/2026 19:16",
+ "atualizado": "08/12/2026 18:01",
  "coleta": "1 normas novas, 0 dias sem edição baixada",
  "datas": [
   "2026-07-06",
@@ -122,9 +122,24 @@
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "normas": [
+  {
+   "id": "24722498",
+   "tipo": "IN",
+   "numero": "44",
+   "titulo": "INSTRUÇÃO NORMATIVA ITI Nº 44, DE 4 DE DEZEMBRO DE 2026",
+   "orgao": "Presidência da República / Comitê Gestor da Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil",
+   "data": "08/12/2026",
+   "secao": "DO1",
+   "edicao": "230",
+   "pagina": "34",
+   "ementa": "Aprova o documento Requisitos das Políticas de Assinatura Digital na ICP-Brasil - DOC-ICP-15.03.",
+   "gatilhos": "seres humanos",
+   "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=34"
+  },
   {
    "id": "24714378",
    "tipo": "Resolução-RE",
