@@ -1,6 +1,6 @@
 {
- "atualizado": "09/12/2026 20:48",
- "coleta": "3 normas novas, 0 dias sem edição baixada",
+ "atualizado": "10/12/2026 23:10",
+ "coleta": "3 normas novas, 1 dias sem edição baixada",
  "datas": [
   "2026-07-06",
   "2026-07-07",
@@ -124,9 +124,52 @@
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "normas": [
+  {
+   "id": "24734723",
+   "tipo": "Portaria",
+   "numero": "1.351",
+   "titulo": "PORTARIA N° 1.351, DE 9 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério da Saúde / Agência Nacional de Vigilância Sanitária",
+   "data": "10/12/2026",
+   "secao": "DO1",
+   "edicao": "232",
+   "pagina": "153",
+   "ementa": "Aprova a atualização da Agenda Regulatória 2026-2027 da Anvisa.",
+   "gatilhos": "pesquisa clinica",
+   "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153"
+  },
+  {
+   "id": "24734778",
+   "tipo": "Resolução-RE",
+   "numero": "4.812",
+   "titulo": "RESOLUÇÃO-RE nº 4.812, DE 9 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério da Saúde / Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos",
+   "data": "10/12/2026",
+   "secao": "DO1",
+   "edicao": "232",
+   "pagina": "154",
+   "ementa": "O COORDENADOR DE PESQUISA CLÍNICA EM MEDICAMENTOS E PRODUTOS BIOLÓGICOS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 112, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve: Art. 1º Deferir petições relacionadas à Coordenação de Pesquisa Clínica em Medicamento",
+   "gatilhos": "ensaio clinico; ensaios clinicos; pesquisa clinica",
+   "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=154"
+  },
+  {
+   "id": "24734779",
+   "tipo": "Resolução-RE",
+   "numero": "4.813",
+   "titulo": "RESOLUÇÃO-RE nº 4.813, DE 9 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério da Saúde / Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos",
+   "data": "10/12/2026",
+   "secao": "DO1",
+   "edicao": "232",
+   "pagina": "155",
+   "ementa": "O COORDENADOR DE PESQUISA CLÍNICA EM MEDICAMENTOS E PRODUTOS BIOLÓGICOS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 112, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve: Art. 1º Indeferir petições relacionadas à Coordenação de Pesquisa Clínica em Medicamen",
+   "gatilhos": "ensaio clinico; ensaios clinicos; pesquisa clinica",
+   "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=155"
+  },
   {
    "id": "24728545",
    "tipo": "Resolução-RE",
