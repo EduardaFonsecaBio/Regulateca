@@ -1,6 +1,6 @@
 {
- "atualizado": "20/12/2026 11:57",
- "coleta": "0 normas novas, 0 dias sem edição baixada",
+ "atualizado": "21/12/2026 15:22",
+ "coleta": "3 normas novas, 0 dias sem edição baixada",
  "datas": [
   "2026-07-06",
   "2026-07-07",
@@ -135,9 +135,52 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "normas": [
+  {
+   "id": "24774937",
+   "tipo": "Resolução-RE",
+   "numero": "4.939",
+   "titulo": "RESOLUÇÃO-RE nº 4.939, DE 17 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério da Saúde / Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos",
+   "data": "21/12/2026",
+   "secao": "DO1",
+   "edicao": "239",
+   "pagina": "148",
+   "ementa": "O COORDENADOR DE PESQUISA CLÍNICA EM MEDICAMENTOS E PRODUTOS BIOLÓGICOS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 112, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve: Art. 1º Deferir petições relacionadas à Coordenação de Pesquisa Clínica em Medicamento",
+   "gatilhos": "ddcm; ensaio clinico; ensaios clinicos; pesquisa clinica; pesquisas clinicas",
+   "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=515&pagina=148"
+  },
+  {
+   "id": "24774938",
+   "tipo": "Resolução-RE",
+   "numero": "4.940",
+   "titulo": "RESOLUÇÃO-RE nº 4.940, DE 17 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério da Saúde / Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos",
+   "data": "21/12/2026",
+   "secao": "DO1",
+   "edicao": "239",
+   "pagina": "148",
+   "ementa": "O COORDENADOR DE PESQUISA CLÍNICA EM MEDICAMENTOS E PRODUTOS BIOLÓGICOS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 112, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve: Art. 1º Autorizar a implementação das petições relacionadas à Coordenação de Pesquisa ",
+   "gatilhos": "ensaios clinicos; pesquisa clinica",
+   "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=515&pagina=148"
+  },
+  {
+   "id": "24774940",
+   "tipo": "Resolução-RE",
+   "numero": "4.941",
+   "titulo": "RESOLUÇÃO-RE nº 4.941, DE 17 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério da Saúde / Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos",
+   "data": "21/12/2026",
+   "secao": "DO1",
+   "edicao": "239",
+   "pagina": "149",
+   "ementa": "O COORDENADOR DE PESQUISA CLÍNICA EM MEDICAMENTOS E PRODUTOS BIOLÓGICOS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 112, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve: Art. 1º Indeferir petições relacionadas à Coordenação de Pesquisa Clínica em Medicamen",
+   "gatilhos": "ddcm; ensaio clinico; ensaios clinicos; pesquisa clinica",
+   "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=515&pagina=149"
+  },
   {
    "id": "24773303",
    "tipo": "Resolução-RE",
