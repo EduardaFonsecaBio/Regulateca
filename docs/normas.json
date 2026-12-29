@@ -1,6 +1,6 @@
 {
- "atualizado": "28/12/2026 16:35",
- "coleta": "0 normas novas, 1 dias sem edição baixada",
+ "atualizado": "29/12/2026 13:52",
+ "coleta": "3 normas novas, 1 dias sem edição baixada",
  "datas": [
   "2026-07-06",
   "2026-07-07",
@@ -142,9 +142,52 @@
   "2026-12-24",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "normas": [
+  {
+   "id": "24808186",
+   "tipo": "Resolução-RE",
+   "numero": "5.062",
+   "titulo": "RESOLUÇÃO-RE nº 5.062 de 28 de DEZEMBRO de 2026",
+   "orgao": "Ministério da Saúde / Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos",
+   "data": "29/12/2026",
+   "secao": "DO1",
+   "edicao": "244",
+   "pagina": "322",
+   "ementa": "O COORDENADOR DE PESQUISA CLÍNICA EM MEDICAMENTOS E PRODUTOS BIOLÓGICOS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 112, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve: Art. 1º Deferir petições relacionadas à Coordenação de Pesquisa Clínica em Medicamento",
+   "gatilhos": "ddcm; ensaio clinico; ensaios clinicos; pesquisa clinica",
+   "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=515&pagina=322"
+  },
+  {
+   "id": "24808187",
+   "tipo": "Resolução-RE",
+   "numero": "5.063",
+   "titulo": "RESOLUÇÃO-RE Nº 5.063, DE 28 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério da Saúde / Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos",
+   "data": "29/12/2026",
+   "secao": "DO1",
+   "edicao": "244",
+   "pagina": "322",
+   "ementa": "O COORDENADOR DE PESQUISA CLÍNICA EM MEDICAMENTOS E PRODUTOS BIOLÓGICOS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 112, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve: Art. 1º Autorizar a implementação das petições relacionadas à Coordenação de Pesquisa ",
+   "gatilhos": "ensaios clinicos; pesquisa clinica",
+   "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=515&pagina=322"
+  },
+  {
+   "id": "24808667",
+   "tipo": "Resolução",
+   "numero": "1.053",
+   "titulo": "RESOLUÇÃO DA DIRETORIA COLEGIADA ANVISA Nº 1.053, DE 28 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério da Saúde / Agência Nacional de Vigilância Sanitária",
+   "data": "29/12/2026",
+   "secao": "DO1",
+   "edicao": "244",
+   "pagina": "307",
+   "ementa": "Altera a Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, que aprova e promulga o Regimento Interno da Agência Nacional de Vigilância Sanitária - Anvisa.",
+   "gatilhos": "boas praticas clinicas; pesquisa clinica",
+   "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=515&pagina=307"
+  },
   {
    "id": "24794814",
    "tipo": "Portaria",
