@@ -1,6 +1,6 @@
 {
- "atualizado": "29/12/2026 13:52",
- "coleta": "3 normas novas, 1 dias sem edição baixada",
+ "atualizado": "30/12/2026 14:44",
+ "coleta": "2 normas novas, 1 dias sem edição baixada",
  "datas": [
   "2026-07-06",
   "2026-07-07",
@@ -143,9 +143,38 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "normas": [
+  {
+   "id": "24814539",
+   "tipo": "Despacho",
+   "numero": "",
+   "titulo": "DESPACHO de 29 de dezembro de 2026",
+   "orgao": "Ministério da Saúde / Secretaria de Ciência, Tecnologia e Inovação em Saúde",
+   "data": "30/12/2026",
+   "secao": "DO1",
+   "edicao": "245",
+   "pagina": "103",
+   "ementa": "Ref.: Processo nº 25000.052356/2024-35. O SECRETÁRIO DE CIÊNCIA, TECNOLOGIA E INOVAÇÃO EM SAÚDE SUBSTITUTO DO MINISTÉRIO DA SAÚDE, no exercício das competências previstas no art. 32 do Anexo I ao Decreto nº 11.798, de 28 de novembro de 2023, resolve prorrogar o prazo para inclusão dos dados na primeira consolidação nacional do Cadastro Nacional de Centros de Pesquisa Clínica (CNCPC), alterando os ",
+   "gatilhos": "pesquisa clinica",
+   "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=515&pagina=103"
+  },
+  {
+   "id": "24814632",
+   "tipo": "Portaria",
+   "numero": "88",
+   "titulo": "PORTARIA SCTIE/MS Nº 88, DE 29 DE DEZEMBRO DE 2026",
+   "orgao": "Ministério da Saúde / Secretaria de Ciência, Tecnologia e Inovação em Saúde",
+   "data": "30/12/2026",
+   "secao": "DO1",
+   "edicao": "245",
+   "pagina": "102",
+   "ementa": "Prorroga, por doze meses, o prazo de duração do Comitê de Acompanhamento Técnico da Plataforma Nacional de Pesquisa que envolve Seres Humanos, no âmbito da Secretaria de Ciência, Tecnologia e Inovação em Saúde - SCTIE/MS. Ref.: 25000.213727/2025-42.",
+   "gatilhos": "seres humanos",
+   "link": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=515&pagina=102"
+  },
   {
    "id": "24808186",
    "tipo": "Resolução-RE",
