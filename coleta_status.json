@@ -1,6 +1,9 @@
 {
- "data": "2026-12-31T16:52",
- "resumo": "0 documentos novos, 0 falhas",
+ "data": "2027-01-01T16:59",
+ "resumo": "0 documentos novos, 2 falhas",
  "novos": [],
- "falhas": []
+ "falhas": [
+  "anvisa_pauta: não abriu https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/pautas/2027 (HTTP 404)",
+  "anvisa_ata: não abriu https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/atas/2027 (HTTP 404)"
+ ]
 }
